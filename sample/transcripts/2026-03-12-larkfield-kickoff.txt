@@ -1,0 +1,65 @@
+Meeting: Website relaunch kickoff
+Date: 2026-03-12
+Client: Larkfield Dental Group
+Attendees: Dana Whitlock (Northbeam Studio), Omar Reyes (Northbeam Studio), Priya Nair (Larkfield Dental Group), Marcus Hale (Larkfield Dental Group)
+
+[00:00:08] Dana: Thanks for joining, everyone. Before we start, Priya, are you still happy for us to record this call for the notes?
+[00:00:19] Priya: Yes, that's fine with us.
+[00:00:31] Dana: Great. The aim today is to settle the scope, the budget and the launch date for the new site.
+[00:00:47] Priya: Good. The board wants the new site live before the summer campaign.
+[00:01:02] Marcus: We have eleven clinics now, and each one needs its own page with opening hours and a booking link.
+[00:01:20] Omar: Understood. I mapped the current site last week and it has about 140 pages, most of them old news posts.
+[00:01:38] Priya: Do we have to move all of those across?
+[00:01:46] Omar: No. I'd keep the last two years of news and redirect the rest to the news index.
+[00:02:05] Priya: That works for me.
+[00:02:14] Dana: Then I'd suggest a smaller site: home, services, the eleven clinic pages, team, news and the booking flow.
+[00:02:33] Marcus: Agreed, 40 pages is plenty for the new site.
+[00:02:45] Priya: What about the online booking system, will it plug into our practice software?
+[00:02:58] Omar: I'm not sure yet, it depends on which version you run. I'll check with the vendor and get back to you by Friday.
+[00:03:20] Priya: Thanks. That one matters a lot to the clinic managers.
+[00:03:34] Dana: On budget, our proposal was £38,000 for design and build, plus £450 a month for hosting and support.
+[00:03:52] Priya: The board gave me a ceiling of £36,000. Can you work within that?
+[00:04:05] Dana: We can if we drop the staff intranet from phase one and keep it for later.
+[00:04:19] Marcus: I'm fine with that, the intranet can wait.
+[00:04:28] Dana: Then we're agreed: the budget is £36,000 for design and build, with hosting at £450 a month.
+[00:04:46] Priya: Agreed.
+[00:04:52] Dana: Omar, can you send the revised sitemap by Friday?
+[00:05:01] Omar: Yes, no problem.
+[00:05:09] Dana: I'll draft the content plan by next Tuesday.
+[00:05:20] Priya: Who writes the clinic pages, us or you?
+[00:05:29] Dana: We write them and you check the facts. Each clinic manager gets a short form to fill in.
+[00:05:44] Marcus: Priya will confirm the list of clinics and managers by end of month.
+[00:05:57] Priya: Yes, that is on me.
+[00:06:05] Omar: For photography, the current pictures are too small for the new layouts.
+[00:06:18] Marcus: I'm worried about that, we don't have the money for a big shoot at every clinic.
+[00:06:31] Omar: We only need three clinics photographed well, and those pictures work across the whole site.
+[00:06:44] Dana: Someone needs to book the photographer within two weeks, or we lose the April slots.
+[00:06:58] Priya: Is the photographer included in the £36,000?
+[00:07:07] Dana: No, photography is separate, roughly £1,800 for the three clinics.
+[00:07:20] Priya: Fine, that comes out of the marketing budget.
+[00:07:31] Marcus: My concern is the launch date, because the summer campaign starts on 1 June.
+[00:07:45] Dana: We planned around that. Design is finished in April, the build runs through May, and launch is on 18 May.
+[00:08:01] Priya: Let's go with 18 May for launch, that leaves two weeks before the campaign.
+[00:08:16] Omar: That's tight but doable if the content arrives on time.
+[00:08:27] Priya: I'll send the logo files and brand colours tomorrow.
+[00:08:37] Omar: Thank you. I'll set up the staging site by 27 March so you can watch progress.
+[00:08:52] Marcus: How many rounds of design changes do we get?
+[00:09:01] Dana: Two rounds are included. Anything beyond that is charged by the day.
+[00:09:14] Marcus: We also had complaints that the old site is hard to use on a phone.
+[00:09:25] Omar: The new one is designed for phones first, and it is tried on real devices before launch.
+[00:09:39] Priya: Good. Our patients are mostly over fifty, so text size matters.
+[00:09:50] Omar: Noted. Body text stays large and the contrast stays high.
+[00:10:02] Marcus: Can patients still phone the clinic straight from the page?
+[00:10:11] Omar: Yes, every clinic page has a tap-to-call button at the top.
+[00:10:23] Dana: One more point on hosting: the £450 covers backups, security updates and two hours of changes a month.
+[00:10:38] Priya: That's fine.
+[00:10:45] Marcus: And who owns the site content and the code once it is finished?
+[00:10:56] Priya: Sorry to cut in, I have to leave in five minutes for a board call.
+[00:11:05] Dana: Understood, let's go through the remaining actions quickly.
+[00:11:14] Dana: We need to update the brand guidelines before design starts.
+[00:11:25] Priya: Marcus will chase the clinic managers for their forms.
+[00:11:34] Marcus: Will do.
+[00:11:40] Priya: One last thing, can we see a first design before Easter?
+[00:11:51] Omar: Let me check the studio calendar and come back to you on that.
+[00:12:03] Dana: Thanks, all. The next call is two weeks from now, same time.
+[00:12:12] Priya: Thank you, speak soon.
